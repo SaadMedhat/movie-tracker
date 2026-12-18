@@ -2,6 +2,9 @@ import type { NextConfig } from "next"
 
 const nextConfig: NextConfig = {
   images: {
+    // TMDB serve già le immagini nelle misure giuste (w342, w780, original): l'ottimizzazione di
+    // Vercel non serve e sul piano gratuito finisce la quota (risposte 402, locandine vuote)
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
